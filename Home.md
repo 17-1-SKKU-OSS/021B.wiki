@@ -1,30 +1,30 @@
-Welcome to the 021B wiki!
-2017.5.16
-021B 20170516
+# 2017.5.16
 
 project name : hanspell-dict-ko
 
-
-What we do on this time?
-
-@ clone and download ZIP file.
-@ we download the Python compiler because the project is based on Python.
-@ we see the code – the commends are written in Korean. It makes us more comfortable the understand.
+----------
 
 
-@ code is not run in WINDOW maybe the reason is this.
-@ we cannot run the code. We do not know how to. So, we will find why it does not run and how to run.
+##이번에 한 일
+
+1. clone and download ZIP file.
+2. we download the Python compiler because the project is based on Python.
+3. we see the code – the commends are written in Korean. It makes us more comfortable the understand.
 
 
-What will we do?
-1. Implement the program.
-2. Find error.
-3. Think about new contents.
-4. Give feedback.
-5. Repeat upper steps.
+* 코드는 윈도우 환경에서 안 돌아가는 듯 하다.
+* 코드를 돌리지 못했고 어떻게 해야할 지 모르겠다. 돌아가지 않는 원인을 찾고 코드를 돌려야한다.
 
 
-Who do what?
+##앞으로 할 것
+1. 프로그램 실행
+2. 에러 찾아보기
+3. 프로그램에 도움이 될만한 새로운 컨텐츠 생각해보기
+4. 피드백 주기
+5. 위의 단계 반복
+
+
+##각자 한 일
 
 Basically all members implement the program.
 Cho wonyi – Implement the program in Ubuntu
