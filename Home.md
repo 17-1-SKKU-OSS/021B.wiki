@@ -5,7 +5,7 @@ project name : hanspell-dict-ko
 ----------
 
 
-##이번에 한 일
+## 이번에 한 일
 
 1. clone and download ZIP file.
 2. we download the Python compiler because the project is based on Python.
@@ -16,7 +16,7 @@ project name : hanspell-dict-ko
 * 코드를 돌리지 못했고 어떻게 해야할 지 모르겠다. 돌아가지 않는 원인을 찾고 코드를 돌려야한다.
 
 
-##앞으로 할 것
+## 앞으로 할 것
 1. 프로그램 실행
 2. 에러 찾아보기
 3. 프로그램에 도움이 될만한 새로운 컨텐츠 생각해보기
@@ -24,7 +24,7 @@ project name : hanspell-dict-ko
 5. 위의 단계 반복
 
 
-##각자 한 일
+## 각자 한 일
 
 Basically all members implement the program.
 Cho wonyi – Implement the program in Ubuntu
